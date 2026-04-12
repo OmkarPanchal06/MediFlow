@@ -1,0 +1,25 @@
+# Professional .gitignore for MediFlow Cloud
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local Data Zones (Do not commit patient data)
+data/raw/
+data/curated/
+data/results/
+data/audit/
+data/quarantine/
+data/logs/
+
+# Environments
+.venv/
+env/
+venv/
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db

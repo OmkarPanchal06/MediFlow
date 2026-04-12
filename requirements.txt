@@ -1,0 +1,35 @@
+# MediFlow Global — Python dependencies
+# Install: pip install -r requirements.txt
+
+# Core data
+pandas>=2.0.0
+numpy>=1.24.0
+pyarrow>=14.0.0       # Parquet read/write
+
+# Analytics
+duckdb>=0.9.0          # Local SQL engine (also works with MotherDuck for cloud)
+
+# Data generation
+# synthea (optional — Java-based, install separately for clinical-grade data)
+
+# Visualization
+plotly>=5.0.0
+dash>=2.11.0
+dash-bootstrap-components>=1.0.0
+
+# AWS (Cloud deployment)
+boto3>=1.28.0
+awswrangler>=3.0.0     # AWS SDK for Pandas
+
+# API & Server
+fastapi>=0.100.0
+uvicorn>=0.23.0
+gunicorn>=21.0.0
+
+# Clinical IA (Predictive AI)
+scikit-learn>=1.2.0
+joblib>=1.3.0
+
+# Dev tools
+pytest>=7.0.0
+black>=23.0.0

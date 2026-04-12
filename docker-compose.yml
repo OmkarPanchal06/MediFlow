@@ -1,0 +1,38 @@
+version: '3.8'
+
+services:
+  # The Clinical AI Dashboard
+  dashboard:
+    build:
+      context: .
+      dockerfile: 4_visualization/Dockerfile.dashboard
+    container_name: mediflow-dashboard
+    ports:
+      - "8050:8050"
+    environment:
+      - MEDIFLOW_HMAC_SECRET=${MEDIFLOW_HMAC_SECRET:-dev-secret-key-123}
+      # The UI can call the API if needed internally
+      - MEDIFLOW_API_URL=http://api:8000
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      - api
+    restart: unless-stopped
+
+  # The Clinical Intelligence API
+  api:
+    build:
+      context: .
+      dockerfile: 8_api_layer/Dockerfile.api
+    container_name: mediflow-api
+    ports:
+      - "8000:8000"
+    environment:
+      - MEDIFLOW_HMAC_SECRET=${MEDIFLOW_HMAC_SECRET:-dev-secret-key-123}
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
+    
+# Volumes Note: We mount the local ./data directory into both containers. 
+# This ensures that when your pipeline (orchestrator.py) runs locally or via cron container,
+# the dashboards immediately see the refreshed S3/Parquet/CSV results.

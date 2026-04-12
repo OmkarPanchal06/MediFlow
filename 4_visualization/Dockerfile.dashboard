@@ -1,0 +1,25 @@
+# Use the official lightweight Python image.
+FROM python:3.10-slim
+
+# Allow statements and log messages to immediately appear in the logs
+ENV PYTHONUNBUFFERED True
+
+# Set the working directory
+WORKDIR /app
+
+# Copy the requirements file into the container
+COPY requirements.txt .
+
+# Install dependencies
+RUN pip install --no-cache-dir --upgrade pip && \
+    pip install --no-cache-dir -r requirements.txt
+
+# Copy the entire project context
+COPY . .
+
+# Expose the Dash default port
+EXPOSE 8050
+
+# Run the Dash server (in production, gunicorn is recommended wrapped around the server)
+# The entrypoint is running app.py
+CMD ["gunicorn", "--bind", "0.0.0.0:8050", "--workers", "2", "--timeout", "120", "4_visualization.app:app.server"]

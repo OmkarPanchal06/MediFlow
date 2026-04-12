@@ -1,0 +1,130 @@
+2026-04-11 23:26:39,631 [INFO] Pipeline Execution Started at 2026-04-11 23:26:39.631429
+2026-04-11 23:26:39,631 [INFO] --- Running Step: Data Generation ---
+2026-04-11 23:26:39,754 [WARNING] Step Data Generation failed (Attempt 1/2).
+2026-04-11 23:26:39,754 [ERROR] Error: Traceback (most recent call last):
+  File "C:\Users\omkar\OneDrive\Desktop\Mediflow\1_data_generation\generate_synthetic_data.py", line 23, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+
+2026-04-11 23:26:39,755 [INFO] Retrying in 2 seconds...
+2026-04-11 23:26:41,868 [WARNING] Step Data Generation failed (Attempt 2/2).
+2026-04-11 23:26:41,871 [ERROR] Error: Traceback (most recent call last):
+  File "C:\Users\omkar\OneDrive\Desktop\Mediflow\1_data_generation\generate_synthetic_data.py", line 23, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+
+2026-04-11 23:26:41,871 [ERROR] Step Data Generation failed after 2 attempts.
+2026-04-11 23:26:41,871 [ERROR] Pipeline aborted due to step failure.
+2026-04-11 23:26:41,872 [ERROR] Pipeline Failed after 0:00:02.240238.
+2026-04-11 23:31:21,134 [INFO] Pipeline Execution Started at 2026-04-11 23:31:21.134864
+2026-04-11 23:31:21,135 [INFO] --- Running Step: Data Generation ---
+2026-04-11 23:31:21,783 [WARNING] Step Data Generation failed (Attempt 1/2).
+2026-04-11 23:31:21,785 [ERROR] Error: Traceback (most recent call last):
+  File "C:\Users\omkar\AppData\Local\Programs\Python\Python310\lib\site-packages\numpy\core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "C:\Users\omkar\AppData\Local\Programs\Python\Python310\lib\site-packages\numpy\core\multiarray.py", line 10, in <module>
+    from . import overrides
+  File "C:\Users\omkar\AppData\Local\Programs\Python\Python310\lib\site-packages\numpy\core\overrides.py", line 8, in <module>
+    from numpy.core._multiarray_umath import (
+ImportError: DLL load failed while importing _multiarray_umath: %1 is not a valid Win32 application.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\omkar\AppData\Local\Programs\Python\Python310\lib\site-packages\numpy\__init__.py", line 144, in <module>
+    from numpy.__config__ import show as show_config
+  File "C:\Users\omkar\AppData\Local\Programs\Python\Python310\lib\site-packages\numpy\__config__.py", line 4, in <module>
+    from numpy.core._multiarray_umath import (
+  File "C:\Users\omkar\AppData\Local\Programs\Python\Python310\lib\site-packages\numpy\core\__init__.py", line 50, in <module>
+    raise ImportError(msg)
+ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python3.10 from "C:\Users\omkar\AppData\Local\Programs\Python\Python310\python.exe"
+  * The NumPy version is: "1.26.4"
+
+and make sure that they are the versions you expect.
+Please carefully study the documentation linked above for further help.
+
+Original error was: DLL load failed while importing _multiarray_umath: %1 is not a valid Win32 application.
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\omkar\OneDrive\Desktop\Mediflow\1_data_generation\generate_synthetic_data.py", line 23, in <module>
+    import numpy as np
+  File "C:\Users\omkar\AppData\Local\Programs\Python\Python310\lib\site-packages\numpy\__init__.py", line 149, in <module>
+    raise ImportError(msg) from e
+ImportError: Error importing numpy: you should not try to import numpy from
+        its source directory; please exit the numpy source tree, and relaunch
+        your python interpreter from there.
+
+2026-04-11 23:31:21,789 [INFO] Retrying in 2 seconds...
+2026-04-11 23:31:24,059 [WARNING] Step Data Generation failed (Attempt 2/2).
+2026-04-11 23:31:24,059 [ERROR] Error: Traceback (most recent call last):
+  File "C:\Users\omkar\AppData\Local\Programs\Python\Python310\lib\site-packages\numpy\core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "C:\Users\omkar\AppData\Local\Programs\Python\Python310\lib\site-packages\numpy\core\multiarray.py", line 10, in <module>
+    from . import overrides
+  File "C:\Users\omkar\AppData\Local\Programs\Python\Python310\lib\site-packages\numpy\core\overrides.py", line 8, in <module>
+    from numpy.core._multiarray_umath import (
+ImportError: DLL load failed while importing _multiarray_umath: %1 is not a valid Win32 application.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\omkar\AppData\Local\Programs\Python\Python310\lib\site-packages\numpy\__init__.py", line 144, in <module>
+    from numpy.__config__ import show as show_config
+  File "C:\Users\omkar\AppData\Local\Programs\Python\Python310\lib\site-packages\numpy\__config__.py", line 4, in <module>
+    from numpy.core._multiarray_umath import (
+  File "C:\Users\omkar\AppData\Local\Programs\Python\Python310\lib\site-packages\numpy\core\__init__.py", line 50, in <module>
+    raise ImportError(msg)
+ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python3.10 from "C:\Users\omkar\AppData\Local\Programs\Python\Python310\python.exe"
+  * The NumPy version is: "1.26.4"
+
+and make sure that they are the versions you expect.
+Please carefully study the documentation linked above for further help.
+
+Original error was: DLL load failed while importing _multiarray_umath: %1 is not a valid Win32 application.
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\omkar\OneDrive\Desktop\Mediflow\1_data_generation\generate_synthetic_data.py", line 23, in <module>
+    import numpy as np
+  File "C:\Users\omkar\AppData\Local\Programs\Python\Python310\lib\site-packages\numpy\__init__.py", line 149, in <module>
+    raise ImportError(msg) from e
+ImportError: Error importing numpy: you should not try to import numpy from
+        its source directory; please exit the numpy source tree, and relaunch
+        your python interpreter from there.
+
+2026-04-11 23:31:24,063 [ERROR] Step Data Generation failed after 2 attempts.
+2026-04-11 23:31:24,063 [ERROR] Pipeline aborted due to step failure.
+2026-04-11 23:31:24,064 [ERROR] Pipeline Failed after 0:00:02.929826.
